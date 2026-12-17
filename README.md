@@ -144,3 +144,44 @@ This repository contains a reconstructed version of our original collaborative u
 - PDF reports use browser printing. XLSX export, email alerts, investment recommendations and JWT authentication are not implemented in this version.
 - The application does not connect to banks or include original private financial records.
 - This is a local development project; production deployment and comprehensive integration testing are outside the verified scope.
+
+## Original Project Screenshots
+
+These images are from the original 2025 project report, not the reconstructed application. Some features shown (such as XLSX export) may differ from the current implementation. Account identifiers in the dashboard have been obscured.
+
+### Login
+
+![login](screenshots/login.png)
+
+### Dashboard
+
+![dashboard](screenshots/dashboard.png)
+
+### Currency Expense Limit
+
+![currency expense limit](screenshots/currency-expense-limit.png)
+
+### Income
+
+![income](screenshots/income.png)
+
+### Expense Forecast
+
+![expense forecast](screenshots/expense-forecast.png)
+
+### Forecast Graph
+
+![forecast graph](screenshots/forecast-graph.png)
+
+### Income Summary
+
+![income summary](screenshots/income-summary.png)
+
+### Income Expense Report
+
+![income expense report](screenshots/income-expense-report.png)
+
+### Report Savings Export
+
+![report savings export](screenshots/report-savings-export.png)
+
