@@ -64,17 +64,23 @@ flowchart TD
 ```text
 Personal-Finance-Management-System/
 ├── finance/
-│   ├── ml.py             # NLP, classification and monthly forecasting
-│   ├── models.py         # Database models
-│   ├── settings.py       # Django configuration
-│   └── urls.py           # API routes and application logic
+│   ├── classification.py  # NLP and expense classification
+│   ├── forecasting.py     # Monthly and daily predictions
+│   ├── ml.py              # Shared ML interfaces
+│   ├── models.py          # Database models
+│   ├── views.py           # API handlers
+│   ├── urls.py            # API routing
+│   ├── settings.py        # Django configuration
+│   └── tests.py           # API and prediction tests
 ├── frontend/
 │   ├── src/
-│   │   ├── main.jsx      # React application
-│   │   └── style.css     # Application styling
-│   ├── package.json
-│   └── vite.config.js
-├── screenshots/          # Original project screenshots
+│   │   ├── components/Line.jsx
+│   │   ├── services/api.js
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── style.css
+│   └── package.json
+├── screenshots/
 ├── manage.py
 ├── requirements.txt
 └── README.md
@@ -114,6 +120,16 @@ npm run dev
 
 Visit [http://localhost:5173](http://localhost:5173) and register an account. Use localhost consistently when accessing the frontend. The application is configured for local development.
 
+## Running Tests
+
+From the project root, with the virtual environment active:
+
+```bash
+python manage.py test finance
+cd frontend
+npm run build
+```
+
 ## Project Team
 
 - [Akshitha Sainath Sanagarapu](https://github.com/AkshithaSanagarapu)
@@ -134,9 +150,9 @@ The current classifier uses sample training examples and available user history.
 
 The application runs locally, does not connect to banks, and contains no original private financial records. Production deployment and comprehensive integration testing have not been verified.
 
-## Original Project Screenshots
+## Application Screenshots
 
-Here are screenshots from our original 2025 project report. They show how the original application looked; some features, such as XLSX export, differ from this reconstructed version. Account identifiers on the dashboard have been obscured.
+Screenshots from our 2025 project report. Some features shown, such as XLSX export, are not included in the current implementation. Account identifiers on the dashboard have been obscured.
 
 ### Login
 

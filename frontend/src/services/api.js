@@ -1,0 +1,2 @@
+export async function api(path, method = 'GET', data) { const csrf = document.cookie.split('; ').find(x => x.startsWith('csrftoken='))?.split('=')[1]; const r = await fetch('/api/' + path + '/', { method, headers: { 'Content-Type': 'application/json', 'X-CSRFToken': csrf || '' }, body: data ? JSON.stringify(data) : undefined }); const j = await r.json(); if (!r.ok)
+    throw Error(j.error || 'Request failed'); return j; }
