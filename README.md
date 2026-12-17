@@ -1,10 +1,8 @@
 # Streamlined Personal Finance Management for Effective Budgeting
 
-### Streamlined Personal Finance Management for Effective Budgeting
+We built this application as our B.Tech major project at G. Narayanamma Institute of Technology and Science (GNITS) in 2025. Our goal was to make everyday budgeting easier by bringing income tracking, expense management and spending predictions together in one place.
 
-The Personal Finance Management System is a full-stack personal finance management application that helps users track income and expenses, manage budgets, automatically categorize spending using Natural Language Processing (NLP), and forecast future expenses using machine learning and time-series analysis.
-
-Developed as a B.Tech major project at G. Narayanamma Institute of Technology and Science (GNITS), 2025. The associated research was presented at ICMISC 2025. This repository contains a restored implementation based on the original project documentation and application screenshots.
+Instead of asking users to categorize every expense manually, we used natural language processing and machine learning to suggest categories from transaction descriptions. We also used ARIMA to estimate future spending based on past expenses. Our research was presented at ICMISC 2025.
 
 ## Features
 
@@ -66,7 +64,7 @@ flowchart TD
 ```text
 Personal-Finance-Management-System/
 ├── finance/
-│   ├── ml.py             # NLP, classification and forecasting
+│   ├── ml.py             # NLP, classification and monthly forecasting
 │   ├── models.py         # Database models
 │   ├── settings.py       # Django configuration
 │   └── urls.py           # API routes and application logic
@@ -76,6 +74,7 @@ Personal-Finance-Management-System/
 │   │   └── style.css     # Application styling
 │   ├── package.json
 │   └── vite.config.js
+├── screenshots/          # Original project screenshots
 ├── manage.py
 ├── requirements.txt
 └── README.md
@@ -115,39 +114,29 @@ npm run dev
 
 Visit [http://localhost:5173](http://localhost:5173) and register an account. Use localhost consistently when accessing the frontend. The application is configured for local development.
 
-## Research and Credits
+## Project Team
 
-**Original project:** Streamlined Personal Finance Management for Effective Budgeting  
-**Institution:** G. Narayanamma Institute of Technology and Science (GNITS)  
-**Year:** 2025  
-**Research presentation:** ICMISC 2025
-
-### Original Project Team
-
-- **[Akshitha Sainath Sanagarapu](https://github.com/AkshithaSanagarapu)**
+- [Akshitha Sainath Sanagarapu](https://github.com/AkshithaSanagarapu)
 - Vineela Sayam
 - Chejarla Vikyathi Sai Chowdary
 
 **Faculty guide:** Mrs. V. Usha
 
-### Repository Maintainer
+**Institution:** G. Narayanamma Institute of Technology and Science (GNITS)
 
-**[Akshitha Sainath Sanagarapu](https://github.com/AkshithaSanagarapu)**
+**Research presentation:** ICMISC 2025
 
-This repository contains a reconstructed version of our original collaborative undergraduate major project, maintained by Akshitha Sainath Sanagarapu. Credit for the original project belongs to all three team members.
+## About This Version
 
-## Restoration Notes and Limitations
+We originally developed this project in 2025. This repository recreates the application using our original report and screenshots, rather than the original source code.
 
-- This is a reconstructed version of the original academic project, not the recovered original source repository.
-- The classifier uses illustrative seed examples and user history rather than the original research training dataset. Original experimental accuracy results have not been reproduced.
-- Currency selection changes display labels only; exchange-rate conversion is not implemented. Use one consistent currency for transaction amounts.
-- PDF reports use browser printing. XLSX export, email alerts, investment recommendations and JWT authentication are not implemented in this version.
-- The application does not connect to banks or include original private financial records.
-- This is a local development project; production deployment and comprehensive integration testing are outside the verified scope.
+The current classifier uses sample training examples and available user history. The original training dataset and research accuracy results have not been reproduced. Currency selection changes the display currency without converting amounts. PDF reports use browser printing; XLSX export, email alerts, investment recommendations and JWT authentication are not included in this version.
+
+The application runs locally, does not connect to banks, and contains no original private financial records. Production deployment and comprehensive integration testing have not been verified.
 
 ## Original Project Screenshots
 
-These images are from the original 2025 project report, not the reconstructed application. Some features shown (such as XLSX export) may differ from the current implementation. Account identifiers in the dashboard have been obscured.
+Here are screenshots from our original 2025 project report. They show how the original application looked; some features, such as XLSX export, differ from this reconstructed version. Account identifiers on the dashboard have been obscured.
 
 ### Login
 
